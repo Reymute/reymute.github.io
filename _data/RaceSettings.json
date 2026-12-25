@@ -1,0 +1,46 @@
+{
+  "Human": {
+    "DisplayName": "людина",
+    "Enabled": true,
+    "ModActive": true,
+    "BasePrice": 600,
+    "MinAge": 4,
+    "MaxAge": 50,
+    "AllowCustomXenotypes": true,
+    "DefaultXenotype": "Baseliner",
+    "PreferredPawnKindDefName": null,
+    "AllowedGenders": {
+      "AllowMale": true,
+      "AllowFemale": true,
+      "AllowOther": false
+    },
+    "XenotypePrices": {
+      "Baseliner": 600.0,
+      "Dirtmole": 1500.0,
+      "Genie": 1100.0,
+      "Highmate": 1400.0,
+      "Hussar": 1700.0,
+      "Impid": 1100.0,
+      "Neanderthal": 1600.0,
+      "Pigskin": 1000.0,
+      "Sanguophage": 2500.0,
+      "Starjack": 1000.0,
+      "Waster": 900.0,
+      "Yttakin": 1400.0
+    },
+    "EnabledXenotypes": {
+      "Baseliner": true,
+      "Dirtmole": true,
+      "Genie": true,
+      "Highmate": true,
+      "Hussar": true,
+      "Impid": true,
+      "Neanderthal": true,
+      "Pigskin": true,
+      "Sanguophage": true,
+      "Starjack": true,
+      "Waster": true,
+      "Yttakin": true
+    }
+  }
+}

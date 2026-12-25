@@ -1,0 +1,174 @@
+{
+  "exportedAt": "2026-12-25T22:31:20.9033470Z",
+  "totalActiveMods": 28,
+  "mods": [
+    {
+      "author": "Captolamia",
+      "name": "[CAP] RICS Storyteller",
+      "steamId": "3794174734",
+      "version": "1.2.0"
+    },
+    {
+      "author": "Captolamia",
+      "name": "[CAP] Rimworld Interactive Chat Service",
+      "steamId": "3603078790",
+      "version": "1.58.0"
+    },
+    {
+      "author": "Reymute",
+      "name": "[CAP] Rimworld Interactive Chat Service (Аддон української локалізації)",
+      "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Nals",
+      "name": "[NL] Facial Animation - WIP",
+      "steamId": "1635901197",
+      "version": null
+    },
+    {
+      "author": "Ludeon Studios",
+      "name": "Anomaly",
+      "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Ludeon Studios",
+      "name": "Biotech",
+      "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Andreas Pardeike",
+      "name": "Camera+",
+      "steamId": "867467808",
+      "version": "3.4.11.0"
+    },
+    {
+      "author": "CrashM",
+      "name": "CM Color Coded Mood Bar [1.1+]",
+      "steamId": "2006605356",
+      "version": null
+    },
+    {
+      "author": "Ludeon Studios",
+      "name": "Core",
+      "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Spdskatr,  CaesarV6",
+      "name": "Damage Indicators [1.7]",
+      "steamId": "2016331497",
+      "version": null
+    },
+    {
+      "author": "Dubwise",
+      "name": "Dubs Break Mod",
+      "steamId": "1722398508",
+      "version": "1.0.2152"
+    },
+    {
+      "author": "Zeracronius",
+      "name": "Dynamic Trade Interface",
+      "steamId": "3020706506",
+      "version": null
+    },
+    {
+      "author": "Andreas Pardeike",
+      "name": "Harmony",
+      "steamId": "2009463077",
+      "version": "3.0.5.0"
+    },
+    {
+      "author": "Ludeon Studios",
+      "name": "Ideology",
+      "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Jaxe",
+      "name": "Interaction Bubbles",
+      "steamId": "1516158345",
+      "version": null
+    },
+    {
+      "author": "assssssqwww",
+      "name": "More Shader Visuals",
+      "steamId": "3835938747",
+      "version": null
+    },
+    {
+      "author": "Ludeon Studios",
+      "name": "Odyssey",
+      "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Peppsen",
+      "name": "P-Music",
+      "steamId": "725130005",
+      "version": null
+    },
+    {
+      "author": "Mehni",
+      "name": "Pick Up And Haul",
+      "steamId": "1279012058",
+      "version": null
+    },
+    {
+      "author": "Usagirei",
+      "name": "Pocket Sand",
+      "steamId": "2226330302",
+      "version": null
+    },
+    {
+      "author": "bogknight",
+      "name": "Random Start",
+      "steamId": "3257028947",
+      "version": "1.3.2"
+    },
+    {
+      "author": "Jaxe",
+      "name": "RimHUD",
+      "steamId": "1508850027",
+      "version": null
+    },
+    {
+      "author": "Ludeon Studios",
+      "name": "Royalty",
+      "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Weilbyte",
+      "name": "Snap Out!",
+      "steamId": "1319782555",
+      "version": "2026.12.23"
+    },
+    {
+      "author": "Divinorium",
+      "name": "Tainted Renaming",
+      "steamId": "2021251001",
+      "version": null
+    },
+    {
+      "author": "NachoToast",
+      "name": "Trading Spot Rewritten",
+      "steamId": "3780903689",
+      "version": "1.2"
+    },
+    {
+      "author": "Oskar Potocki,  XeoNovaDan,  Orion,  Kikohi,  Taranchuk,  Sarg Bjornson,  Erdelf",
+      "name": "Vanilla Expanded Framework",
+      "steamId": "2023507013",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Helixien,  Erin,  Luizi,  ISOREX,  erdelf,  Sarg",
+      "name": "Vanilla Textures Expanded",
+      "steamId": "2016436324",
+      "version": null
+    }
+  ]
+}
